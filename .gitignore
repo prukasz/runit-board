@@ -1,0 +1,13 @@
+# What Altium Designer writes next to the project as it works: backups, logs, previews and output folders.
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.SchDocPreview
+*.PcbDocPreview
+*.SchLibPreview
+*.PcbLibPreview
+*.PrjPcbVariants
+~$*
+.~lock.*
+# Released outputs are copied by hand into fabrication/ and docs/.

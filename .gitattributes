@@ -1,0 +1,17 @@
+# Altium Designer files and fabrication outputs are kept byte for byte: no line ending changes on any system.
+* -text
+
+# The repository's own text is LF everywhere.
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary design files: no textual diff or merge.
+*.SchDoc binary
+*.SchLib binary
+*.PcbDoc binary
+*.PcbLib binary
+*.PCBDwf binary
+*.xlsx binary
+*.pdf binary
+*.png binary
