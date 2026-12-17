@@ -17,7 +17,7 @@ An ESP32-S3 board that runs motors, servos and sensors from 5 V to 20 V, measure
 </p>
 
 > [!NOTE]
-> v0.1 is a proof of concept. It was built to prove the [runIT](https://github.com/prukasz/runit-project) firmware and
+> v0.1 is a proof of concept. It was built to prove the [runIT](https://github.com/zip-tie/runit-project) firmware and
 > app on real hardware with real loads. runIT runs on any ESP32 board, so this one is a demo and a reference, not a
 > requirement.
 >
@@ -124,8 +124,8 @@ runit-board/
 
 ## Part of runIT
 
-This board is one part of [runIT](https://github.com/prukasz/runit-project):
-[runit-esp](https://github.com/prukasz/runit-esp) is the firmware and [runit-app](https://github.com/prukasz/runit-app)
+This board is one part of [runIT](https://github.com/zip-tie/runit-project):
+[runit-esp](https://github.com/zip-tie/runit-esp) is the firmware and [runit-app](https://github.com/zip-tie/runit-app)
 is the app. Report board issues in this repository.
 
 ## Authors
